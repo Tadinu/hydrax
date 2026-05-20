@@ -480,7 +480,7 @@ class SamplingBasedController(ABC):
         tk = jnp.linspace(0.0, self.plan_horizon, self.num_knots)
         return SamplingParams(tk=tk, mean=mean, rng=rng)
 
-    @abstractmethod
+    
     def sample_knots(self, params: Any) -> Tuple[jax.Array, Any]:
         """Sample a set of control spline knots U ~ π(params).
 
@@ -492,7 +492,7 @@ class SamplingBasedController(ABC):
             Updated parameters (e.g., with a new PRNG key).
         """
 
-    @abstractmethod
+    
     def update_params(self, params: Any, rollouts: Trajectory) -> Any:
         """Update the policy parameters π(params) using the rollouts.
 

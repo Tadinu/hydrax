@@ -13,7 +13,7 @@ class RiskStrategy(ABC):
     might take the best-case cost.
     """
 
-    @abstractmethod
+    
     def combine_costs(self, costs: jax.Array) -> jax.Array:
         """Combine costs from different randomizations.
 
